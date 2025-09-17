@@ -1,0 +1,91 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background: #f9fafb;
+  color: #333;
+  padding: 0 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 40px 20px 20px;
+  background: #2563eb;
+  color: white;
+  border-radius: 0 0 12px 12px;
+}
+header h1 {
+  font-size: 2.5rem;
+}
+header .subtitle {
+  margin-top: 6px;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+/* Blog container */
+.blog-container {
+  max-width: 800px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Post card */
+.post {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.post:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* Post title */
+.post-title {
+  color: #1d4ed8;
+  margin-bottom: 8px;
+  font-size: 1.6rem;
+}
+
+/* Meta info */
+.meta {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+.meta .author {
+  font-weight: 600;
+}
+.meta .date {
+  font-style: italic;
+}
+
+/* Summary text */
+.summary {
+  font-size: 1rem;
+  color: #444;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px 10px;
+  background: #f3f4f6;
+  color: #555;
+  margin-top: 40px;
+  border-radius: 12px 12px 0 0;
+}
